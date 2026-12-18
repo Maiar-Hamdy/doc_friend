@@ -1,0 +1,127 @@
+{
+  "edition": "2.0",
+  "audience": "Mayar \u2014 contributor",
+  "entry": "03_INDIVIDUALS/MAYAR/CONTRIBUTOR_ENTRY.md",
+  "files": [
+    {
+      "path": "01_SHARED/API_AND_EVENT_CONTRACTS.md",
+      "sha256": "5181d2e0c253b2af96fe941ca75eed7bc57a0ca7c62c4da4b48ee8a1d114a0e9",
+      "bytes": 14712
+    },
+    {
+      "path": "01_SHARED/ARCHITECTURE_AND_DATA_STRUCTURES.md",
+      "sha256": "630a501ca4cd5580e3baa13f883b7047e9465574f17f0e637d0cc3b9f9840c08",
+      "bytes": 11804
+    },
+    {
+      "path": "01_SHARED/DATA_MODEL_AND_INTEGRITY.md",
+      "sha256": "61b60960adfb6bcd47f68aa968e6f6f5963cf1575549f64d92ac06d7303e84bb",
+      "bytes": 15722
+    },
+    {
+      "path": "01_SHARED/ENGINEERING_CHARTER.md",
+      "sha256": "b235aa0ce9718621a61da93a2d1d6f9b257c7544df2e41f8e09e67f92eca9fba",
+      "bytes": 8842
+    },
+    {
+      "path": "01_SHARED/SCOPE_AND_OWNERSHIP.md",
+      "sha256": "74914f666c41904d24f4832f6d32f82a82e4f4356b1d3a2350eaa125f22a3040",
+      "bytes": 37728
+    },
+    {
+      "path": "01_SHARED/START_HERE.md",
+      "sha256": "3dd917dff543d454c86929831d2a0f9b87e2d6177ba1644ed0ece61bd6b08e22",
+      "bytes": 1317
+    },
+    {
+      "path": "02_TEAM_SPECIFICATIONS/AI/SPECIFICATION.md",
+      "sha256": "bbb258d8a40aac31600577a1ff46d5d454cfb0890602125ef218b57fdc54a3f6",
+      "bytes": 9980
+    },
+    {
+      "path": "02_TEAM_SPECIFICATIONS/BACKEND/SPECIFICATION.md",
+      "sha256": "80b008525ccf9bc81cfe73f24e8c0874b851fc23d262788adc61e83120a3fc6b",
+      "bytes": 22289
+    },
+    {
+      "path": "02_TEAM_SPECIFICATIONS/NETWORK_SECURITY/SPECIFICATION.md",
+      "sha256": "b103b3529daa02ab096c730ec70b61c1a2aefea02a5586896a213c9761013bb1",
+      "bytes": 20474
+    },
+    {
+      "path": "03_INDIVIDUALS/MAYAR/CONTRIBUTOR_ENTRY.md",
+      "sha256": "4968a477349bbcb99961c117721e40329abacd465888f54fcefa8a45c5dd18e7",
+      "bytes": 1010
+    },
+    {
+      "path": "03_INDIVIDUALS/MAYAR/WORK_PACKAGE.md",
+      "sha256": "22cf290f93e8b665f0c91d545e48ba815b1f8ca6feb0840c7e3ada66cb585d06",
+      "bytes": 17573
+    },
+    {
+      "path": "03_INDIVIDUALS/MOHAMED_NABIL/WORK_PACKAGE.md",
+      "sha256": "03793e95d8ed4c49be19c103e6f6b998bb84049b5fa6d3dbdaec7a0f7012aefa",
+      "bytes": 9560
+    },
+    {
+      "path": "06_PLANNING/ACCEPTANCE_AND_DELIVERY.md",
+      "sha256": "bc1c5f11a206cc62a822a5eae96d8df0011cd1374d319c272f4bf22101d8d770",
+      "bytes": 9889
+    },
+    {
+      "path": "06_PLANNING/PROPOSED_ADDITIONS.md",
+      "sha256": "590ba5a313d02485ba196580834514f87fda9812b5e53d45f0b85104fb4bc974",
+      "bytes": 15301
+    },
+    {
+      "path": "06_PLANNING/SPRINT_PLAN.md",
+      "sha256": "e546bca9b80658032b91002a4f3b580d5d433e597237fefd7eaa1f8b7d83a64d",
+      "bytes": 15984
+    },
+    {
+      "path": "07_REFERENCES/LATEST_CATALOG_AND_RUNS.md",
+      "sha256": "abce70a417f613f9f20a8bfaf6a2a5a8201b4f73a3a709537bb6d5ffbc7ebb90",
+      "bytes": 10919
+    },
+    {
+      "path": "07_REFERENCES/SOURCE_CATALOG.md",
+      "sha256": "8c12a622f088e092e1760b798ecfa3bed5610caa679913346104fee151d09d2f",
+      "bytes": 4226
+    },
+    {
+      "path": "07_REFERENCES/SOURCE_MANIFEST.json",
+      "sha256": "7964282035ae23c9c70c04c3a06c0688c9102214740de26e7458f370d1e77a38",
+      "bytes": 827
+    },
+    {
+      "path": "07_REFERENCES/UI_SOURCE_INDEX.md",
+      "sha256": "d01995fea29b1c864c39d79ce311d10b6afda119cdb7a4afe7d42dda3f0a202c",
+      "bytes": 19535
+    },
+    {
+      "path": "07_REFERENCES/originals/Friend-Peanut-Full-Details.md",
+      "sha256": "7cbb91d312be11a53ece81a85c02e1a7df5e5438f5d4c6ed051113d16b5eb7c2",
+      "bytes": 372398
+    },
+    {
+      "path": "07_REFERENCES/originals/Friend-Peanut.html",
+      "sha256": "703b79274d30d6359799e6c945e2ad3b02a57f73e00f136cf2e0a37a605cedfe",
+      "bytes": 449652
+    },
+    {
+      "path": "08_REGISTERS/GOVERNANCE.json",
+      "sha256": "2cf48aba46ade7976ec175a653b8614e6b8296c5dfd083c749d452a9d1ea9b7a",
+      "bytes": 459
+    },
+    {
+      "path": "08_REGISTERS/requirements.json",
+      "sha256": "ea12c9ceeb0f7adf73ce8a67d78ede36054f982b2d940fea8ec6f2f34f27dea8",
+      "bytes": 60246
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "09736d10c8232fed07a0a52aa922b0ea92312c7204bf2e114b1d3bb553216272",
+      "bytes": 1432
+    }
+  ]
+}

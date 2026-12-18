@@ -1,0 +1,13 @@
+{
+  "edition": "2.0",
+  "cto": "Ayman Mossad",
+  "flutterTeamLead": "Ayman Mossad",
+  "backendTeamLead": "Mayar",
+  "networkSecurityOwner": "Yousef Hesham",
+  "aiSolutionOwner": "Mohamed Nabil",
+  "retainContributorAssignments": true,
+  "independentReviewRequired": true,
+  "priorEdition": "Friend-Peanut-Implementation-Plan-EN-2026-12-15",
+  "canonicalRoot": "Friend-Peanut-CTO-Delivery-Kit-EN-2026-12-15",
+  "implementationStatus": "PLANNED"
+}

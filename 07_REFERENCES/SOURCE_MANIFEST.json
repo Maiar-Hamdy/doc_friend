@@ -1,0 +1,20 @@
+[
+  {
+    "originalPath": "D:\\Friend Peanut\\Friend-Peanut.html",
+    "packagePath": "07_REFERENCES/originals/Friend-Peanut.html",
+    "bytes": 449652,
+    "sha256": "703b79274d30d6359799e6c945e2ad3b02a57f73e00f136cf2e0a37a605cedfe"
+  },
+  {
+    "originalPath": "D:\\Friend Peanut\\Friend-Peanut-Full-Details.md",
+    "packagePath": "07_REFERENCES/originals/Friend-Peanut-Full-Details.md",
+    "bytes": 372398,
+    "sha256": "7cbb91d312be11a53ece81a85c02e1a7df5e5438f5d4c6ed051113d16b5eb7c2"
+  },
+  {
+    "originalPath": "C:\\Users\\Ayman Mossad\\Desktop\\JOBDROP_SENIOR_DOTNET_BACKEND_SPECIFICATION.md",
+    "role": "Engineering specification style only; not copied as Friend Peanut requirements",
+    "bytes": 94441,
+    "sha256": "91ce4fdeb9cb146d363162e645dd9f56740a192b0c14fff3674a5fe3e0ee316c"
+  }
+]
